@@ -1,0 +1,14 @@
+{
+  "CALL_001": {
+    "customer_id": "C001",
+    "transcript": "My phone arrived broken and I want a refund."
+  },
+  "CALL_002": {
+    "customer_id": "C002",
+    "transcript": "My delivery is always late and I'm frustrated."
+  },
+  "CALL_003": {
+    "customer_id": "C003",
+    "transcript": "This is the third time your service failed and I want to speak to a manager."
+  }
+}

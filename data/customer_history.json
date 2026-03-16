@@ -1,0 +1,20 @@
+{
+  "C001": {
+    "name": "Alice",
+    "loyalty_tier": "Gold",
+    "previous_complaints": 2,
+    "previous_refunds": 1
+  },
+  "C002": {
+    "name": "Bob",
+    "loyalty_tier": "Silver",
+    "previous_complaints": 0,
+    "previous_refunds": 0
+  },
+  "C003": {
+    "name": "Charlie",
+    "loyalty_tier": "Bronze",
+    "previous_complaints": 3,
+    "previous_refunds": 2
+  }
+}
